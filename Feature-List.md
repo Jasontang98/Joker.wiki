@@ -28,3 +28,5 @@
 * Logged in users are able to create a bio for their profile.
 * Logged in users are able to edit their user information.
 
+## 7. Messages
+* Logged in users can message other users.
