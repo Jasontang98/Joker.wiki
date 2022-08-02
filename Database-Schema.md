@@ -10,7 +10,11 @@
 | email           | string    | not null, unique      |
 | hashed_password | binary    | not null              |
 | bio             | string    |                       |
+| header          | string    |                       |
 | prof_pic_url    | string    |                       |
+| location        | string    |                       |
+| birthday        | string    |                       |
+| joined          | timestamp |                       |
 | created_at      | timestamp | not null              |
 | updated_at      | timestamp | not null              |
 
