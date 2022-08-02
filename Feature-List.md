@@ -27,3 +27,4 @@
 * Logged in users to visit other users profiles and see their jokes they have posted.
 * Logged in users are able to create a bio for their profile.
 * Logged in users are able to edit their user information.
+
